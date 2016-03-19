@@ -4,9 +4,11 @@
 
 ## Component-level attributes
 
-* **Map Height** - map height in pixels
+* **SQL Query** - query to get the data, must be three columns, e.g. `select lat, lng, weight from mydata`.
 
-* **Google Sign-in** - Set to Yes to sign-in user to Google (only applicable if Google API Key is provided)
+* **Map Height** - map height in pixels.
+
+* **Google Sign-in** - Set to Yes to sign-in user to Google (only applicable if Google API Key is provided).
 
 * **Dissipating** - specifies whether heatmaps dissipate on zoom. Yes means the radius of influence of a data point is specified by the radius option only. When dissipating is disabled, the radius option is interpreted as a radius at zoom level 0.
 
