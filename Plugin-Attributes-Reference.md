@@ -1,6 +1,6 @@
 ## Application-level attribute
 
-* **Google API Key** (optional)
+* **Google API Key** (optional)- if you don't set this, you may get a "Google Maps API warning: NoApiKeys" warning in the console log. You can add this later if required. Refer: https://developers.google.com/maps/documentation/javascript/get-api-key#get-an-api-key
 
 ## Component-level attributes
 
