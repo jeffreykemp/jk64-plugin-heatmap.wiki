@@ -1,0 +1,1 @@
+* **mapLoaded** - triggered when the map has been loaded.
