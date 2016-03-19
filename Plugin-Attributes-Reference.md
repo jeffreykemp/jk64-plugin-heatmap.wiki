@@ -1,0 +1,19 @@
+## Application-level attribute
+
+* **Google API Key** (optional)
+
+## Component-level attributes
+
+* **Map Height** - map height in pixels
+
+* **Google Sign-in** - Set to Yes to sign-in user to Google (only applicable if Google API Key is provided)
+
+* **Dissipating** - specifies whether heatmaps dissipate on zoom. Yes means the radius of influence of a data point is specified by the radius option only. When dissipating is disabled, the radius option is interpreted as a radius at zoom level 0.
+
+* **Opacity** - the opacity of the heatmap, expressed as a number between 0 and 1.
+
+* **Radius** - the radius of influence for each data point, in pixels.
+
+* **Map Style** (optional) - the default map is styled as per the normal Google maps. Most heatmaps, however, are difficult to see in contrast with all the default colours, so a map style with fewer colours (e.g. greyscale or something close to it) is recommended. Easiest way is to copy one from a site like https://snazzymaps.com/. Refer to the Attribute help for a sample.
+
+* **Number of Rows** - the plugin uses this to determine the maximum number of records it will read from your query. You should set this to the expected maximum number of records. The larger the dataset, the longer it will take to load.
