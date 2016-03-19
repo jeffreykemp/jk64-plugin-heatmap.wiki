@@ -2,10 +2,8 @@ Welcome to the jk64-plugin-heatmap wiki!
 
 ## Plugin Reference
 
-* [[SQL Query examples|SQL-query-examples]]
 * [[Plugin Attributes|plugin-attributes-reference]]
 * [[Plugin Events|plugin-events-reference]]
-* [[Version History|plugin-version-history]]
 
 ## Useful links:
 
