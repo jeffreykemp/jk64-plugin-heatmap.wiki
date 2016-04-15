@@ -16,7 +16,7 @@
 
 * **Radius** - the radius of influence for each data point, in pixels.
 
-* **Map Style** (optional) - the default map is styled as per the normal Google maps. Most heatmaps, however, are difficult to see in contrast with all the default colours, so a map style with fewer colours (e.g. greyscale or something close to it) is recommended. Easiest way is to copy one from a site like https://snazzymaps.com/ - just click the "Copy" button on the style you like, and Paste into the plugin attribute. Refer to the Attribute help for a sample.
+* **Map Style** (optional) - the default map is styled as per the normal Google maps. Most heatmaps, however, are difficult to see in contrast with all the default colours, so a map style with fewer colours (e.g. greyscale or something close to it) is recommended. You can generate your own map style using [this tool](http://gmaps-samples-v3.googlecode.com/svn/trunk/styledmaps/wizard/index.html) or copy one from a site like https://snazzymaps.com/ - just click the "Copy" button on the style you like, and Paste into the plugin attribute. Refer to the Attribute help for a sample.
 
 * **Number of Rows** - the plugin uses this to determine the maximum number of records it will read from your query. You should set this to the expected maximum number of records. The larger the dataset, the longer it will take to load.
 
