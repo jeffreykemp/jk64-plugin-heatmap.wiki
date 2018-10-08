@@ -10,7 +10,7 @@
 
 * **Map Height** - map height in pixels.
 
-* **Google Sign-in** - [this parameter is no longer applicable]
+* **Google Sign-in** - Set to Yes to enable Google sign-in on the map.
 
 * **Dissipating** - specifies whether heatmaps dissipate on zoom. Yes means the radius of influence of a data point is specified by the radius option only. When dissipating is disabled, the radius option is interpreted as a radius at zoom level 0.
 
