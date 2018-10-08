@@ -1,6 +1,8 @@
 ## Application-level attribute
 
-* **Google API Key** (optional)- if you don't set this, you may get a "Google Maps API warning: NoApiKeys" warning in the console log. You can add this later if required. Refer: https://developers.google.com/maps/documentation/javascript/get-api-key#get-an-api-key
+* **Google API Key**
+
+    Required. If you don't set this, you will get an error popup and a "NoApiKeys" error in the console log. Refer: https://developers.google.com/maps/documentation/javascript/get-api-key#get-an-api-key
 
 ## Component-level attributes
 
@@ -8,7 +10,7 @@
 
 * **Map Height** - map height in pixels.
 
-* **Google Sign-in** - Set to Yes to sign-in user to Google (only applicable if Google API Key is provided).
+* **Google Sign-in** - [this parameter is no longer applicable]
 
 * **Dissipating** - specifies whether heatmaps dissipate on zoom. Yes means the radius of influence of a data point is specified by the radius option only. When dissipating is disabled, the radius option is interpreted as a radius at zoom level 0.
 
