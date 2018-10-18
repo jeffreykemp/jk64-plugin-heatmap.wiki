@@ -9,6 +9,6 @@ Welcome to the jk64-plugin-heatmap wiki!
 
 * [Google Maps JavaScript API Reference](https://developers.google.com/maps/documentation/javascript/reference)
 * [Get your Google API Key](https://developers.google.com/maps/documentation/javascript/get-api-key#get-an-api-key)
-* [Make your own Map Styles](http://gmaps-samples-v3.googlecode.com/svn/trunk/styledmaps/wizard/index.html)
+* [Make your own Map Styles](https://mapstyle.withgoogle.com/)
 * [Snazzy Map Styles](https://snazzymaps.com/)
 * [apex.world](https://apex.world)
